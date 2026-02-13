@@ -1,0 +1,151 @@
+[gd_scene format=3 uid="uid://cg0dabl0ngwa4"]
+
+[ext_resource type="Script" uid="uid://8kydppacbfft" path="res://UI/creditos.gd" id="1_fs4ss"]
+[ext_resource type="Texture2D" uid="uid://dyid1iug3nhei" path="res://Art/Captura desde 2026-02-13 09-49-40.png" id="1_nnfwj"]
+[ext_resource type="Texture2D" uid="uid://cufcfosrhlws0" path="res://Art/Captura de pantalla 2026-02-11 204610.png" id="2_sdlee"]
+[ext_resource type="FontFile" uid="uid://dlgra6ukwtmbf" path="res://Fuentes/Qaaxee.ttf" id="3_1fss0"]
+
+[sub_resource type="Animation" id="Animation_1fss0"]
+resource_name = "Creditos"
+length = 50.0
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Label:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 49.933334),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(512, 1100), Vector2(512, -4056)]
+}
+
+[sub_resource type="Animation" id="Animation_fs4ss"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Label:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(512, 1232)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_inlyx"]
+_data = {
+&"Creditos": SubResource("Animation_1fss0"),
+&"RESET": SubResource("Animation_fs4ss")
+}
+
+[node name="Creditos" type="Node2D" unique_id=2021098809]
+script = ExtResource("1_fs4ss")
+
+[node name="CapturaDesde20260213094940" type="Sprite2D" parent="." unique_id=688169316]
+position = Vector2(963, 583)
+scale = Vector2(3, 3)
+texture = ExtResource("1_nnfwj")
+
+[node name="CapturaDePantalla20260211204610" type="Sprite2D" parent="." unique_id=192856094]
+position = Vector2(318, 521)
+scale = Vector2(4, 4)
+texture = ExtResource("2_sdlee")
+
+[node name="CapturaDePantalla20260211204612" type="Sprite2D" parent="." unique_id=142416371]
+position = Vector2(-139, 516)
+scale = Vector2(4, 4)
+texture = ExtResource("2_sdlee")
+
+[node name="CapturaDePantalla20260211204613" type="Sprite2D" parent="." unique_id=630549246]
+position = Vector2(2059, 509)
+scale = Vector2(4, 4)
+texture = ExtResource("2_sdlee")
+
+[node name="CapturaDePantalla20260211204611" type="Sprite2D" parent="." unique_id=674793811]
+position = Vector2(1599, 543)
+scale = Vector2(4, 4)
+texture = ExtResource("2_sdlee")
+
+[node name="Label" type="Label" parent="." unique_id=564598538]
+offset_left = 512.0
+offset_top = 1232.0
+offset_right = 3172.0
+offset_bottom = 5436.0
+theme_override_fonts/font = ExtResource("3_1fss0")
+theme_override_font_sizes/font_size = 64
+text = "Whispers of the Lost Shadows
+
+
+Programming: 
+	-XogosAquí
+
+Lore: 
+	-XogosAqui
+
+Musical art: 
+	-XogosAquí
+
+Dialogues: 
+	-XogosAquí
+
+General idea: 
+	-XogosAquí
+
+Director and producer:
+	-XogosAquí
+
+Artistic structuring:
+	-XogosAquí
+
+Level designer: 
+	-XogosAquí
+
+Puzzle designer: 
+	-XogosAquí
+
+Beta testers: 
+	-Gojer
+	-Dimitrix
+	-XogosAquí
+ 	-Attlas
+
+Visual art:
+	-Tiopalada
+	-Ansimuz
+	-Legnops	
+
+English Editor:
+	-Elizabeth
+
+Many thanks to them for 
+providing the assets for free
+
+Excuse my English, 
+I know it's not the best xD
+
+Above all, many thanks to my friends, 
+who gave me moral support, 
+and especially to all the members 
+of the \"Ham Jam\" jam group for
+ giving me the opportunity to participate 
+in this competition. 
+Thank you very much.
+
+A game created and developed with love
+by XogosAquí
+"
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=635080983]
+libraries/ = SubResource("AnimationLibrary_inlyx")
+autoplay = &"Creditos"
+
+[node name="HBoxContainer" type="HBoxContainer" parent="." unique_id=905695004]
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Marker2D" type="Marker2D" parent="." unique_id=282305253]
+position = Vector2(856, -1808)

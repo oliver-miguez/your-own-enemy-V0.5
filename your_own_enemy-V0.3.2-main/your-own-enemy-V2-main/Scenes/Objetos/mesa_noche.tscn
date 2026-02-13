@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://bpq4fosgmt8cp"]
+
+[ext_resource type="Texture2D" uid="uid://o8ac3y3enwx8" path="res://Art/Mesa de noche.png" id="1_3mv46"]
+[ext_resource type="Script" uid="uid://ch6qcyg40jn86" path="res://Scripts/MesaNoche/mesa_noche.gd" id="1_11dco"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_3mv46"]
+size = Vector2(114, 20)
+
+[node name="MesaNoche" type="Node2D" unique_id=637913565]
+script = ExtResource("1_11dco")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=707959659]
+scale = Vector2(0.4, 0.4)
+texture = ExtResource("1_3mv46")
+
+[node name="Area2D" type="Area2D" parent="." unique_id=1286209308]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=1436851051]
+position = Vector2(0, 30)
+shape = SubResource("RectangleShape2D_3mv46")
+
+[connection signal="body_entered" from="Area2D" to="." method="_on_area_2d_body_entered"]
+[connection signal="body_exited" from="Area2D" to="." method="_on_area_2d_body_exited"]

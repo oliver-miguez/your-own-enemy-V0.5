@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://cfqua0ne33qyy"]
+
+[ext_resource type="Script" uid="uid://dwoxxxseew8ct" path="res://Scripts/Clock/clock.gd" id="1_55fdq"]
+[ext_resource type="Texture2D" uid="uid://dvl1eyiuvrewv" path="res://Art/Reloj.png" id="1_s7hhp"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_4jjgc"]
+size = Vector2(20, 60)
+
+[node name="Clock" type="Node2D" unique_id=318413584]
+script = ExtResource("1_55fdq")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=2106288101]
+scale = Vector2(0.2, 0.2)
+texture = ExtResource("1_s7hhp")
+
+[node name="Area2D" type="Area2D" parent="." unique_id=1678623041]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=1381431767]
+position = Vector2(0, 20)
+shape = SubResource("RectangleShape2D_4jjgc")
+
+[connection signal="body_entered" from="Area2D" to="." method="_on_area_2d_body_entered"]
+[connection signal="body_exited" from="Area2D" to="." method="_on_area_2d_body_exited"]

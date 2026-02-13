@@ -1,0 +1,11 @@
+It seems that thousands of shadows can be seen through the reflection
+MainCharacter: How terrifying
+Do you want to come closer to take a look?
+- Yes
+	if {PuedeEspejo} == true:
+		You feel your soul being absorbed, and you cannot control it
+		[signal arg="zona_espejos"]
+	else:
+		You sense the shadows dissipating
+- No
+	You pull yourself away from the mirror

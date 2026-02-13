@@ -1,0 +1,51 @@
+[gd_resource type="AudioBusLayout" format=3 uid="uid://wv7jdalfxmoi"]
+
+[sub_resource type="AudioEffectEQ" id="AudioEffectEQ_j3pel"]
+resource_name = "EQ"
+band_db/32_hz = 24.0
+band_db/100_hz = 24.0
+band_db/320_hz = 24.0
+band_db/1000_hz = 24.0
+band_db/3200_hz = -38.9
+band_db/10000_hz = -25.5
+
+[sub_resource type="AudioEffectReverb" id="AudioEffectReverb_j3pel"]
+resource_name = "Reverb"
+
+[sub_resource type="AudioEffectPhaser" id="AudioEffectPhaser_j3pel"]
+resource_name = "Phaser"
+
+[sub_resource type="AudioEffectPanner" id="AudioEffectPanner_j3pel"]
+resource_name = "Panner"
+
+[sub_resource type="AudioEffectFilter" id="AudioEffectFilter_j3pel"]
+resource_name = "Filter"
+
+[sub_resource type="AudioEffectFilter" id="AudioEffectFilter_g28q7"]
+resource_name = "Filter"
+
+[sub_resource type="AudioEffectFilter" id="AudioEffectFilter_n8wo2"]
+resource_name = "Filter"
+
+[resource]
+bus/0/volume_db = 2.6470032
+bus/0/effect/0/effect = SubResource("AudioEffectEQ_j3pel")
+bus/0/effect/0/enabled = false
+bus/0/effect/1/effect = SubResource("AudioEffectReverb_j3pel")
+bus/0/effect/1/enabled = false
+bus/0/effect/2/effect = SubResource("AudioEffectPhaser_j3pel")
+bus/0/effect/2/enabled = false
+bus/0/effect/3/effect = SubResource("AudioEffectPanner_j3pel")
+bus/0/effect/3/enabled = false
+bus/0/effect/4/effect = SubResource("AudioEffectFilter_j3pel")
+bus/0/effect/4/enabled = true
+bus/0/effect/5/effect = SubResource("AudioEffectFilter_g28q7")
+bus/0/effect/5/enabled = true
+bus/1/name = &"Estornudo"
+bus/1/solo = false
+bus/1/mute = false
+bus/1/bypass_fx = false
+bus/1/volume_db = -30.146484
+bus/1/send = &"Master"
+bus/1/effect/0/effect = SubResource("AudioEffectFilter_n8wo2")
+bus/1/effect/0/enabled = true

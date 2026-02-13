@@ -1,0 +1,7 @@
+if {Puede_pasar_estatua} == false:
+	This door appears to be[wave] locked [/wave]
+elif {Puede_pasar_estatua} == true:
+	Would you like to come inside?
+	- Yes
+		[signal arg="enter_door_statua"]
+	- No

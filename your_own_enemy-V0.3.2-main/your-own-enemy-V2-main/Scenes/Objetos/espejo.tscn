@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://c06125elek31x"]
+
+[ext_resource type="Script" uid="uid://boj7uwc5pr1kd" path="res://Scripts/Espejo/espejo.gd" id="1_642l7"]
+[ext_resource type="Texture2D" uid="uid://bhhfyas1wtxx1" path="res://Art/Espejo.png" id="1_b601n"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_b601n"]
+size = Vector2(40, 23)
+
+[node name="Espejo" type="Node2D" unique_id=1943402082]
+script = ExtResource("1_642l7")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1500314606]
+scale = Vector2(0.2, 0.2)
+texture = ExtResource("1_b601n")
+
+[node name="Area2D" type="Area2D" parent="." unique_id=2099548722]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=742580574]
+position = Vector2(0, 17.5)
+shape = SubResource("RectangleShape2D_b601n")
+
+[connection signal="body_entered" from="Area2D" to="." method="_on_area_2d_body_entered"]
+[connection signal="body_exited" from="Area2D" to="." method="_on_area_2d_body_exited"]

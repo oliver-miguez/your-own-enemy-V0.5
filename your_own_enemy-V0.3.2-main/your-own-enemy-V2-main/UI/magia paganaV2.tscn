@@ -1,0 +1,82 @@
+[gd_scene format=3 uid="uid://cp30wgmb87p1o"]
+
+[ext_resource type="FontFile" uid="uid://dlgra6ukwtmbf" path="res://Fuentes/Qaaxee.ttf" id="1_qs44t"]
+
+[sub_resource type="Animation" id="Animation_qs44t"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Mp:visible")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Mp:modulate")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 1)]
+}
+
+[sub_resource type="Animation" id="Animation_etkxw"]
+resource_name = "label"
+length = 8.0
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Mp:visible")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 7.9),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [true, false]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Mp:modulate")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 3.9, 4.0333333, 7.9),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 1), Color(1, 1, 1, 1), Color(1, 1, 1, 0)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_xh6wp"]
+_data = {
+&"RESET": SubResource("Animation_qs44t"),
+&"label": SubResource("Animation_etkxw")
+}
+
+[node name="Control" type="Control" unique_id=711818110]
+texture_filter = 1
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Al" type="AnimationPlayer" parent="." unique_id=720838586]
+libraries/ = SubResource("AnimationLibrary_xh6wp")
+
+[node name="Mp" type="Label" parent="." unique_id=662189076]
+layout_mode = 0
+offset_left = -141.0
+offset_top = -80.0
+offset_right = -34.0
+offset_bottom = -57.0
+theme_override_fonts/font = ExtResource("1_qs44t")

@@ -1,0 +1,4 @@
+Do you wish to go to the floor below?
+- Yes
+	[signal arg="cambio_planta_baja"]
+- No

@@ -1,0 +1,4 @@
+This door looks different, do you want to come in?
+- Yes
+	[signal arg="return_inicio"]
+- No

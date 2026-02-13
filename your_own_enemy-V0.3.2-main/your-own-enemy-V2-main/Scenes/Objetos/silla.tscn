@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://dhmolm0pvxgyg"]
+
+[ext_resource type="Texture2D" uid="uid://dkh2flt0e7ij3" path="res://Art/Silla.png" id="1_eu77t"]
+
+[node name="Silla" type="Node2D" unique_id=718642834]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=33569730]
+scale = Vector2(0.3, 0.3)
+texture = ExtResource("1_eu77t")

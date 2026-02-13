@@ -1,0 +1,4 @@
+Would you like to come inside?
+- Yes
+	[signal arg="enter_door3"]
+- No

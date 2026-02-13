@@ -1,0 +1,80 @@
+MainCharacter: [shake]A piano, which is supposed to do this here[/shake]
+Do you want to touch it?
+- No
+- Yes
+	A message lies encrypted; only the Master, the malevolent  who rules over a heathen soul, shall dare to touch it
+	He who lacks the mastery and control of his soul shall be punished, having a portion of his magic drained.
+	MainCharacter: What, then, do I dare to touch?
+	- Leave it
+		You chose to leave it
+		[end_timeline]
+	- Play the pinao
+		[text_input text="Enter the secret code:" var="notas"]
+	elif {notas} == "BAD DEAD":
+		[signal arg="stop_music"]
+		[signal arg="piano_correct"]
+		audio "res://Musica/MusicaPiano4.wav" [volume="-0.5"]
+		[wait time="6.86"]
+		[signal arg="play_music"]
+		The old power of the pagan gods that lay within these keys now bleeds into your very soul.
+		The power of revelation is yours. Through it, the truth that lies past a thousand reflections shall finally be unveiled
+		set {PuedeEspejo} = true
+	if {notas} == "b a d d e a d":
+		[signal arg="stop_music"]
+		[signal arg="piano_correct"]
+		audio "res://Musica/MusicaPiano4.wav" [volume="-0.5"]
+		[wait time="6.86"]
+		[signal arg="play_music"]
+		The old power of the pagan gods that lay within these keys now bleeds into your very soul.
+		A power of revelation is yours. Through it, the truth that lies past a thousand reflections shall finally be unveiled
+		set {PuedeEspejo} = true
+	elif {notas} == "bad dead":
+		[signal arg="stop_music"]
+		[signal arg="piano_correct"]
+		audio "res://Musica/MusicaPiano4.wav" [volume="-0.5"]
+		[wait time="6.86"]
+		[signal arg="play_music"]
+		The old power of the pagan gods that lay within these keys now bleeds into your very soul.
+		A power of revelation is yours. Through it, the truth that lies past a thousand reflections shall finally be unveiled
+		set {PuedeEspejo} = true
+	elif {notas} == "baddead":
+		[signal arg="stop_music"]
+		[signal arg="piano_correct"]
+		audio "res://Musica/MusicaPiano4.wav" [volume="-0.5"]
+		[wait time="6.86"]
+		[signal arg="play_music"]
+		The old power of the pagan gods that lay within these keys now bleeds into your very soul.
+		A power of revelation is yours. Through it, the truth that lies past a thousand reflections shall finally be unveiled
+		set {PuedeEspejo} = true
+	elif {notas} == "BADDEAD":
+		[signal arg="stop_music"]
+		[signal arg="piano_correct"]
+		audio "res://Musica/MusicaPiano4.wav" [volume="-0.5"]
+		[wait time="6.86"]
+		[signal arg="play_music"]
+		The old power of the pagan gods that lay within these keys now bleeds into your very soul.
+		A power of revelation is yours. Through it, the truth that lies past a thousand reflections shall finally be unveiled
+		set {PuedeEspejo} = true
+	elif {notas} == "B A D D E A D":
+		[signal arg="stop_music"]
+		[signal arg="piano_correct"]
+		audio "res://Musica/MusicaPiano4.wav" [volume="-0.5"]
+		[wait time="6.86"]
+		[signal arg="play_music"]
+		The old power of the pagan gods that lay within these keys now bleeds into your very soul.
+		A power of revelation is yours. Through it, the truth that lies past a thousand reflections shall finally be unveiled
+		set {PuedeEspejo} = true
+	elif {} == "bad dead":
+		[signal arg="stop_music"]
+		[signal arg="piano_correct"]
+		audio "res://Musica/MusicaPiano4.wav" [volume="-0.5"]
+		[wait time="6.86"]
+		[signal arg="play_music"]
+		The old power of the pagan gods that lay within these keys now bleeds into your very soul.
+		A power of revelation is yours. Through it, the truth that lies past a thousand reflections shall finally be unveiled
+		set {PuedeEspejo} = true
+	else:
+		[signal arg="piano_perdida"]
+		The old power of the pagan gods that lay within these keys now bleeds into your very soul,\
+		taking away part of your magic
+		set {PuedeEspejo} = false

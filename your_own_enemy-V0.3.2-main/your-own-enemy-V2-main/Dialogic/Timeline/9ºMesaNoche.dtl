@@ -1,0 +1,13 @@
+This table appears to conceal something within its chambers
+Do you want to open it?
+- Yes
+	if {Magia} <= 55.0:
+		All you see is a bracelet and some papers.
+		At first, you pay it no mind, yet you soon realize it emanates a singular, otherworldly power
+		An inscription is carved upon it\:
+		[wave]Only the unmovable soul of the one who lies in sorrow shall be granted a power of most covetous nature[/wave]
+	else:
+		All you see is a bracelet and some papers.
+		It doesn't matter at all, just leave it as it was.
+- No
+	You leave without looking inside

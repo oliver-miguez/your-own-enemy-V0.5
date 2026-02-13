@@ -1,0 +1,4 @@
+Do you want to reset the tombs?
+- Yes
+	[signal arg="reset_tombs"]
+- No

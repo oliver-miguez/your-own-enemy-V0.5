@@ -1,0 +1,11 @@
+For years, the Catacombs of Morrigan lay hidden beneath the shroud of the vast Albatros Forest
+It had been years since the tragedy that darkened the continent\: religious wars that scorched our lands and sapped our will to live
+Yet beyond the devastation, the faith of the pagan believers radiated a power unlike any other — a force few could hope to challenge
+With the support of all southern realms, we prevailed, yet their remnants still linger before us
+Thus, Aleyte, drawn by the allure of pagan magic, embarks on a quest for new discoveries — and in doing so, unveils the Catacombs.
+Are you ready?
+- Yes
+	Let us begin
+- No
+	I suspected as much\: you are a weak soul
+	[signal arg="end_game"]

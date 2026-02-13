@@ -1,0 +1,7 @@
+The eyes of truth
+if {Magia} >= 60.0:
+	MainCharacter: What a mysterious painting, it seems to emanate a [wave] special force[/wave]
+	MainCharacter:  Something is written here
+	MainCharacter: The [shake]bad[/shake] chorde, the [shake]dead[/shake] of silence—two keys to awaken a music that the world shall never hear
+	MainCharacter: This seems to refer to something important.
+There appears to be text, but the magic barrier prevents you from seeing it

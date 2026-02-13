@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://55f0xfrqf86a"]
+
+[ext_resource type="Script" uid="uid://lympopyqc1iv" path="res://Scripts/Libreria/libreria.gd" id="1_30buy"]
+[ext_resource type="Texture2D" uid="uid://br4nl4emqm4pw" path="res://Art/Libreria.png" id="1_qc7yv"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ldode"]
+size = Vector2(51, 26)
+
+[node name="Libreria" type="Node2D" unique_id=703805762]
+script = ExtResource("1_30buy")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1083522657]
+scale = Vector2(0.4, 0.4)
+texture = ExtResource("1_qc7yv")
+
+[node name="Area2D" type="Area2D" parent="." unique_id=1061960782]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=2031290552]
+position = Vector2(0, 25)
+shape = SubResource("RectangleShape2D_ldode")
+
+[connection signal="body_entered" from="Area2D" to="." method="_on_area_2d_body_entered"]
+[connection signal="body_exited" from="Area2D" to="." method="_on_area_2d_body_exited"]

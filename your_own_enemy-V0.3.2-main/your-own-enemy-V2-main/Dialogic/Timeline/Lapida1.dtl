@@ -1,0 +1,10 @@
+if {lapida_activada} == false:
+	Do you want to activate it?
+	- Yes
+		[signal arg="lapida_toggle_1"]
+	- No
+else:
+	Do you want to deactivate it?
+	- Yes
+		[signal arg="lapida_toggle_1"]
+	- No

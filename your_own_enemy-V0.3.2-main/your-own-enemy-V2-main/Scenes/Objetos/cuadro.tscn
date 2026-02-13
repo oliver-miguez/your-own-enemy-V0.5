@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://cojt1y05mu5kp"]
+
+[ext_resource type="Script" uid="uid://s06nn13tmd87" path="res://Scripts/Cuadro/cuadro.gd" id="1_7ra1k"]
+[ext_resource type="Texture2D" uid="uid://ojfpwhs1cv08" path="res://Art/Cuadro.png" id="1_itjwo"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_itjwo"]
+size = Vector2(53, 103)
+
+[node name="Cuadro" type="Node2D" unique_id=440853985]
+script = ExtResource("1_7ra1k")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=771128462]
+scale = Vector2(0.3, 0.3)
+texture = ExtResource("1_itjwo")
+
+[node name="Area2D" type="Area2D" parent="." unique_id=1945451028]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=1501000416]
+position = Vector2(0.5, 19.5)
+shape = SubResource("RectangleShape2D_itjwo")
+
+[connection signal="body_entered" from="Area2D" to="." method="_on_area_2d_body_entered"]
+[connection signal="body_exited" from="Area2D" to="." method="_on_area_2d_body_exited"]

@@ -1,0 +1,18 @@
+MainCharacter: [shake]Wow, I never thought a clock could be this scary…[/shake]
+The clock door is slightly open — do you open it all the way?
+- Yes
+	You opened the door
+	[signal arg="clock_opened"]
+	audio - [volume="-15.1" bus="Estornudo"]
+	MainCharacter: [wave]Cof Cof, Oh… this is really bad[/wave]
+	You sense a fragment of your magic fading into the void…
+	Nothing important here, just a lot of dust blocking your airway
+	You feel like a piece is missing…[wave] how strange [/wave]
+	if {tenemos_item} == true:
+		Remember the gear you obtained and place it in the clock
+		MainCharacter: This could work
+		[signal arg="reloj_reparado"]
+		Thou feelest the surge of magic through thy veins, as the veil that clouded thy sight is rent asunder
+- No
+	[signal arg="no_clock_opened"]
+	You leave the door closed.

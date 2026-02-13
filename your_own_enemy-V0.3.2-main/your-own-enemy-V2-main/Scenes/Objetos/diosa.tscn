@@ -1,0 +1,53 @@
+[gd_scene format=3 uid="uid://ntvy4o6lx3s2"]
+
+[ext_resource type="Texture2D" uid="uid://b82dfjdyfnjno" path="res://Red hood free (zipped) Folder/idle sheet-Sheet.png" id="1_v1xx1"]
+
+[sub_resource type="Animation" id="Animation_v1xx1"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite2D:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [0]
+}
+
+[sub_resource type="Animation" id="Animation_5spdo"]
+resource_name = "idle"
+length = 1.7
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite2D:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9, 1, 1.1, 1.2, 1.3, 1.4, 1.5, 1.6, 1.7),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 1,
+"values": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_fucm7"]
+_data = {
+&"RESET": SubResource("Animation_v1xx1"),
+&"idle": SubResource("Animation_5spdo")
+}
+
+[node name="Node2D" type="Node2D" unique_id=394101780]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1593278100]
+modulate = Color(0.17486858, 0.00036300212, 0.3212235, 1)
+position = Vector2(11, -4)
+texture = ExtResource("1_v1xx1")
+hframes = 18
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=642070395]
+libraries/ = SubResource("AnimationLibrary_fucm7")
+autoplay = &"idle"

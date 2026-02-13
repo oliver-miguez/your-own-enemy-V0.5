@@ -1,0 +1,15 @@
+It’s just a normal library… but one book stands out from the rest
+Will you read it?
+- No
+	You leave it where it was
+- Yes
+	if {Magia} >= 60.0:
+		Conjuration and Mastery\:
+		The tome for those who command its mastery through the rites of pagan magics
+		Veiled within the[wave] [color=red]eyes of truth[/color][/wave]
+		Here lie the penances of those who prayed in ages past
+		Below, the torn page can be seen
+		MainCharacter: The eyes of truth, [wave]mmmm[/wave]
+	else:
+		Your vision fades into a blur, as if a sphere of mystic energy obscures your sight
+		MainCharacter: I must seek that which shall grant me the clarity to read this

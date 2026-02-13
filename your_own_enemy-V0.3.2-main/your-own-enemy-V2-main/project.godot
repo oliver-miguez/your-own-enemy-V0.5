@@ -1,0 +1,204 @@
+; Engine configuration file.
+; It's best edited using the editor UI and not directly,
+; since the parameters that go here are not all obvious.
+;
+; Format:
+;   [section] ; section goes between []
+;   param=value ; assign values to parameters
+
+config_version=5
+
+[application]
+
+config/name="Your own enemy"
+run/main_scene="uid://c03vj3v1a6fcc"
+config/features=PackedStringArray("4.6", "Forward Plus")
+config/icon="res://icon.svg"
+
+[audio]
+
+buses/default_bus_layout="uid://cuaj0hmybbyad"
+
+[autoload]
+
+Dialogic="*uid://ds2q0uclmolvu"
+ManageMovement="*uid://cfj22vy4emu2h"
+PuzzleTumbas="*uid://bsgjsugk6s84k"
+
+[dialogic]
+
+directories/dch_directory={
+"Cuadro": "res://Dialogic/Character/Cuadro.dch",
+"MainCharacter": "res://Dialogic/Character/MainCharacter.dch",
+"The Truth": "res://Dialogic/Character/The Truth.dch"
+}
+directories/dtl_directory={
+"10ºRegresoZona1DesdeZona2": "res://Dialogic/Timeline/10ºRegresoZona1DesdeZona2.dtl",
+"11ºLibro1Toch": "res://Dialogic/Timeline/11ºLibro1Toch.dtl",
+"12ºLibro2": "res://Dialogic/Timeline/12ºLibro2.dtl",
+"13ºLibro3": "res://Dialogic/Timeline/13ºLibro3.dtl",
+"14ºPuerta3Zona1": "res://Dialogic/Timeline/14ºPuerta3Zona1.dtl",
+"1º_Entrar_Mansion": "res://Dialogic/Timeline/1º_Entrar_Mansion.dtl",
+"2ºNoPuedesAbrirLaPuerta": "res://Dialogic/Timeline/2ºNoPuedesAbrirLaPuerta.dtl",
+"3º_Un_reloj_sospechoso": "res://Dialogic/Timeline/3º_Un_reloj_sospechoso.dtl",
+"4ºEl_piano": "res://Dialogic/Timeline/4ºEl_piano.dtl",
+"5ºLibreria": "res://Dialogic/Timeline/5ºLibreria.dtl",
+"6ºPregunta_Cambiar habitación": "res://Dialogic/Timeline/6ºPregunta_Cambiar habitación.dtl",
+"7ºEspejo": "res://Dialogic/Timeline/7ºEspejo.dtl",
+"8ºCuadro": "res://Dialogic/Timeline/8ºCuadro.dtl",
+"9ºMesaNoche": "res://Dialogic/Timeline/9ºMesaNoche.dtl",
+"Desbloquear puerta tumbas": "res://Dialogic/Timeline/Desbloquear puerta tumbas.dtl",
+"Dialogoc Final": "res://Dialogic/Timeline/Dialogoc Final.dtl",
+"Estatua": "res://Dialogic/Timeline/Estatua.dtl",
+"INTRO": "res://Dialogic/Timeline/INTRO.dtl",
+"Lapida1": "res://Dialogic/Timeline/Lapida1.dtl",
+"Lapida2timeline": "res://Dialogic/Timeline/Lapida2timeline.dtl",
+"Lapida3timeline": "res://Dialogic/Timeline/Lapida3timeline.dtl",
+"Lapida4timeline": "res://Dialogic/Timeline/Lapida4timeline.dtl",
+"Lapida5timeline": "res://Dialogic/Timeline/Lapida5timeline.dtl",
+"Muertetimeline": "res://Dialogic/Timeline/Muertetimeline.dtl",
+"PuertaAEstatua": "res://Dialogic/Timeline/PuertaAEstatua.dtl",
+"PuertaMaginca": "res://Dialogic/Timeline/PuertaMaginca.dtl",
+"RegresoZona3": "res://Dialogic/Timeline/RegresoZona3.dtl",
+"Resetear": "res://Dialogic/Timeline/Resetear.dtl",
+"otra vez": "res://Dialogic/Timeline/otra vez.dtl"
+}
+layout/style_directory={
+"": "res://Dialogic/Styles/New_File.tres",
+"New_File": "res://Dialogic/Styles/New_File.tres"
+}
+glossary/default_case_sensitive=true
+layout/style_list=["res://Dialogic/Styles/New_File.tres"]
+layout/default_style="res://Dialogic/Styles/New_File.tres"
+text/letter_speed=0.01
+text/initial_text_reveal_skippable=true
+text/text_reveal_skip_delay=0.1
+text/advance_delay=0.1
+text/autoadvance_per_character_delay=0.1
+text/autoadvance_ignored_characters_enabled=true
+animations/join_default_length=0.5
+animations/join_default_wait=true
+animations/leave_default_length=0.5
+animations/leave_default_wait=true
+animations/cross_fade_default_length=0.5
+choices/autofocus_first=true
+choices/delay=0.2
+choices/reveal_delay=0
+choices/reveal_by_input=false
+save/autosave_delay=60.0
+save/encryption_on_exports_only=true
+text/autopauses={}
+audio/channel_defaults={
+"": {
+"audio_bus": "",
+"fade_length": 0.0,
+"loop": false,
+"volume": 0.0
+},
+"music": {
+"audio_bus": "",
+"fade_length": 0.0,
+"loop": true,
+"volume": 0.0
+}
+}
+variables={
+"Magia": 40,
+"PuedeEspejo": false,
+"Puede_pasar_estatua": false,
+"dios": "",
+"lapida2_activada": false,
+"lapida3_activada": false,
+"lapida4_activada": false,
+"lapida5_activada": false,
+"lapida_activada": false,
+"notas": "",
+"reiniciar_todo": false,
+"sabe_tocar": false,
+"tenemos_item": false
+}
+translation/enabled=false
+translation/original_locale="es"
+translation/file_mode=1
+translation/translation_folder="res://Dialogic/Español"
+translation/save_mode=0
+translation/add_separator=false
+translation/id_counter=16
+translation/locales=[]
+
+[display]
+
+window/size/mode=3
+
+[editor_plugins]
+
+enabled=PackedStringArray("res://addons/dialogic/plugin.cfg")
+
+[file_customization]
+
+folder_colors={
+"res://Art/": "red",
+"res://Dialogic/": "orange",
+"res://Fuentes/": "yellow",
+"res://Musica/": "teal",
+"res://Red hood free (zipped) Folder/": "blue",
+"res://Scenes/": "purple",
+"res://Scripts/": "pink",
+"res://Zip/": "gray",
+"res://gothicvania church files/": "green"
+}
+
+[global_group]
+
+main=""
+
+[input]
+
+Izquierda={
+"deadzone": 0.2,
+"events": [Object(InputEventKey,"resource_local_to_scene":false,"resource_name":"","device":-1,"window_id":0,"alt_pressed":false,"shift_pressed":false,"ctrl_pressed":false,"meta_pressed":false,"pressed":false,"keycode":0,"physical_keycode":65,"key_label":0,"unicode":97,"location":0,"echo":false,"script":null)
+]
+}
+Derecha={
+"deadzone": 0.2,
+"events": [Object(InputEventKey,"resource_local_to_scene":false,"resource_name":"","device":-1,"window_id":0,"alt_pressed":false,"shift_pressed":false,"ctrl_pressed":false,"meta_pressed":false,"pressed":false,"keycode":0,"physical_keycode":68,"key_label":0,"unicode":100,"location":0,"echo":false,"script":null)
+]
+}
+Arriba={
+"deadzone": 0.2,
+"events": [Object(InputEventKey,"resource_local_to_scene":false,"resource_name":"","device":-1,"window_id":0,"alt_pressed":false,"shift_pressed":false,"ctrl_pressed":false,"meta_pressed":false,"pressed":false,"keycode":0,"physical_keycode":87,"key_label":0,"unicode":119,"location":0,"echo":false,"script":null)
+]
+}
+Abajo={
+"deadzone": 0.2,
+"events": [Object(InputEventKey,"resource_local_to_scene":false,"resource_name":"","device":-1,"window_id":0,"alt_pressed":false,"shift_pressed":false,"ctrl_pressed":false,"meta_pressed":false,"pressed":false,"keycode":0,"physical_keycode":83,"key_label":0,"unicode":115,"location":0,"echo":false,"script":null)
+]
+}
+dialogic_default_action={
+"deadzone": 0.5,
+"events": [Object(InputEventKey,"resource_local_to_scene":false,"resource_name":"","device":0,"window_id":0,"alt_pressed":false,"shift_pressed":false,"ctrl_pressed":false,"meta_pressed":false,"pressed":false,"keycode":4194309,"physical_keycode":0,"key_label":0,"unicode":0,"location":0,"echo":false,"script":null)
+, Object(InputEventMouseButton,"resource_local_to_scene":false,"resource_name":"","device":-1,"window_id":0,"alt_pressed":false,"shift_pressed":false,"ctrl_pressed":false,"meta_pressed":false,"button_mask":0,"position":Vector2(0, 0),"global_position":Vector2(0, 0),"factor":1.0,"button_index":1,"canceled":false,"pressed":true,"double_click":false,"script":null)
+, Object(InputEventKey,"resource_local_to_scene":false,"resource_name":"","device":0,"window_id":0,"alt_pressed":false,"shift_pressed":false,"ctrl_pressed":false,"meta_pressed":false,"pressed":false,"keycode":32,"physical_keycode":0,"key_label":0,"unicode":0,"location":0,"echo":false,"script":null)
+, Object(InputEventKey,"resource_local_to_scene":false,"resource_name":"","device":0,"window_id":0,"alt_pressed":false,"shift_pressed":false,"ctrl_pressed":false,"meta_pressed":false,"pressed":false,"keycode":88,"physical_keycode":0,"key_label":0,"unicode":0,"location":0,"echo":false,"script":null)
+, Object(InputEventJoypadButton,"resource_local_to_scene":false,"resource_name":"","device":0,"button_index":0,"pressure":0.0,"pressed":false,"script":null)
+]
+}
+TextAction={
+"deadzone": 0.2,
+"events": [Object(InputEventKey,"resource_local_to_scene":false,"resource_name":"","device":-1,"window_id":0,"alt_pressed":false,"shift_pressed":false,"ctrl_pressed":false,"meta_pressed":false,"pressed":false,"keycode":0,"physical_keycode":70,"key_label":0,"unicode":102,"location":0,"echo":false,"script":null)
+]
+}
+
+[internationalization]
+
+locale/translations=PackedStringArray("res://Dialogic/Español/dialogic_10ºRegresoZona1DesdeZona2_translation.en.translation", "res://Dialogic/Español/dialogic_11ºLibro1Toch_translation.en.translation", "res://Dialogic/Español/dialogic_12ºLibro2_translation.en.translation", "res://Dialogic/Español/dialogic_13ºLibro3_translation.en.translation", "res://Dialogic/Español/dialogic_14ºPuerta3Zona1_translation.en.translation", "res://Dialogic/Español/dialogic_2ºNoPuedesAbrirLaPuerta_translation.en.translation", "res://Dialogic/Español/dialogic_3º_Un_reloj_sospechoso_translation.en.translation", "res://Dialogic/Español/dialogic_4ºEl_piano_translation.en.translation", "res://Dialogic/Español/dialogic_5ºLibreria_translation.en.translation", "res://Dialogic/Español/dialogic_6ºPregunta_Cambiar habitación_translation.en.translation", "res://Dialogic/Español/dialogic_7ºEspejo_translation.en.translation", "res://Dialogic/Español/dialogic_8ºCuadro_translation.en.translation", "res://Dialogic/Español/dialogic_9ºMesaNoche_translation.en.translation", "res://Dialogic/Español/dialogic_character_translations.en.translation", "res://Dialogic/Español/dialogic_Desbloquear puerta tumbas_translation.en.translation", "res://Dialogic/Español/dialogic_Estatua_translation.en.translation", "res://Dialogic/Español/dialogic_INTRO_translation.en.translation", "res://Dialogic/Español/dialogic_Lapida1_translation.en.translation", "res://Dialogic/Español/dialogic_Lapida2timeline_translation.en.translation", "res://Dialogic/Español/dialogic_Lapida3timeline_translation.en.translation", "res://Dialogic/Español/dialogic_Lapida4timeline_translation.en.translation", "res://Dialogic/Español/dialogic_Lapida5timeline_translation.en.translation", "res://Dialogic/Español/dialogic_Muertetimeline_translation.en.translation", "res://Dialogic/Español/dialogic_otra vez_translation.en.translation", "res://Dialogic/Español/dialogic_PuertaAEstatua_translation.en.translation", "res://Dialogic/Español/dialogic_PuertaMaginca_translation.en.translation", "res://Dialogic/Español/dialogic_RegresoZona3_translation.en.translation", "res://Dialogic/Español/dialogic_Resetear_translation.en.translation")
+locale/test="es"
+
+[physics]
+
+3d/physics_engine="Jolt Physics"
+
+[rendering]
+
+textures/canvas_textures/default_texture_filter=0
+rendering_device/driver.windows="d3d12"

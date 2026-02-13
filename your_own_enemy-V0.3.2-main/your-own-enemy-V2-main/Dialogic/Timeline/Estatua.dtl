@@ -1,0 +1,51 @@
+He who dares awaken the grieving soul shall be cast into a trial for the keen and the watchful
+They who lay claim to forbidden power must surmount these rites\:
+Who is thy god?
+[text_input text="Who is thy god?" var="dios"]
+if {dios} == "morrigan":
+	The balance is restored
+	label pregunta
+	Shalt thou consecrate five stars unto this game?"
+	- Yes
+		Interesting
+		Take this offering in my honor
+		Seek its rightful place, and it shall grant thee the power thou cravest
+		[wave]You have received a piece, shaped like a gear.[/wave]
+		[signal arg="item"]
+	- Obviously not
+		This won't affect you at all, but feel bad because you made someone cry
+		jump pregunta
+elif {dios} == "MORRIGAN":
+	The balance is restored
+	label pregunta
+	Shalt thou consecrate five stars unto this game?"
+	- Yes
+		Interesting
+		Take this offering in my honor
+		Seek its rightful place, and it shall grant thee the power thou cravest
+		[wave]You have received a piece, shaped like a gear.[/wave]
+		[signal arg="item"]
+	- Obviously not
+		This won't affect you at all, but feel bad because you made someone cry
+		jump pregunta
+elif {dios} == "Morrigan":
+	The balance is restored
+	label pregunta
+	Shalt thou consecrate five stars unto this game?"
+	- Yes
+		Interesting
+		Take this offering in my honor
+		Seek its rightful place, and it shall grant thee the power thou cravest
+		[wave]You have received a piece, shaped like a gear.[/wave]
+		[signal arg="item"]
+	- Obviously not
+		This won't affect you at all, but feel bad because you made someone cry
+		jump pregunta
+else:
+	Thy wit is but ash before my presence! Thou hast grasped nothing, creature of clay. Return to the void and dare not return until thy soul awakens
+	[signal arg="perdida_grande"]
+	It is plain thou hast failed to grasp the weight of pagan magics
+	Our Goddess Morrigan has overcome thee, and thou art found wanting
+	Thou art worth naught
+	Death is all thou meritest
+	[signal arg="muerte"]

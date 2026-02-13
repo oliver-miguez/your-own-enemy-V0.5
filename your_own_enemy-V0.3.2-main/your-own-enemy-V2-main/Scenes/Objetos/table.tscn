@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://b6n5ln3rnvq1t"]
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_qod8c"]
+load_path = "res://.godot/imported/table.png-ad12a25e2497f509a7c45be4c9509abb.ctex"
+
+[node name="Table" type="Node2D" unique_id=75647699]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1336764958]
+scale = Vector2(0.1, 0.1)
+texture = SubResource("CompressedTexture2D_qod8c")

@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://1mbmrnr8412j"]
+
+[ext_resource type="Texture2D" uid="uid://cd6hj15w0fb2m" path="res://Art/Ventana.png" id="1_1ub3l"]
+
+[node name="Ventana" type="Node2D" unique_id=765927227]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=2083823155]
+scale = Vector2(0.6, 0.6)
+texture = ExtResource("1_1ub3l")

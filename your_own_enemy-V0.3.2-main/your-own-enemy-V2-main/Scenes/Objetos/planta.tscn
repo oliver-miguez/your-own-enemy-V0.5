@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://cl4elvo65le73"]
+
+[ext_resource type="Texture2D" uid="uid://cdl3ovr6t45yp" path="res://Art/Planta.png" id="1_dajab"]
+
+[node name="Planta" type="Node2D" unique_id=237707423]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1360621988]
+scale = Vector2(0.3, 0.3)
+texture = ExtResource("1_dajab")

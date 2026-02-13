@@ -1,0 +1,154 @@
+[gd_scene format=3 uid="uid://c03vj3v1a6fcc"]
+
+[ext_resource type="Texture2D" uid="uid://d4kviome5rvfy" path="res://gothicvania church files/gothicvania church files/Assets/ENVIRONMENT/backgrounds.png" id="1_0h2wq"]
+[ext_resource type="Script" uid="uid://b6cmpoqo0pojg" path="res://UI/menu.gd" id="1_qmqfe"]
+[ext_resource type="Texture2D" uid="uid://cufcfosrhlws0" path="res://Art/Captura de pantalla 2026-02-11 204610.png" id="2_4hkxj"]
+[ext_resource type="FontFile" uid="uid://dlgra6ukwtmbf" path="res://Fuentes/Qaaxee.ttf" id="2_wfiwe"]
+[ext_resource type="Texture2D" uid="uid://b6jl5fv25sq22" path="res://Art/Captura de pantalla 2026-02-11 204616.png" id="3_qmqfe"]
+[ext_resource type="AudioStream" uid="uid://rjuvov0gqvee" path="res://Musica/TemploEgipcio.wav" id="6_kfjwn"]
+
+[sub_resource type="Animation" id="Animation_kfjwn"]
+resource_name = "FinTrans"
+length = 5.0
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("CanvasLayer/ColorRect:color")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 4.9),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Color(0, 0, 0, 0), Color(0, 0, 0, 1)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("AudioStreamPlayer2D:volume_db")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 5),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [-6.804, -10.0]
+}
+
+[sub_resource type="Animation" id="Animation_e05sn"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("CanvasLayer/ColorRect:color")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(0, 0, 0, 1)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("AudioStreamPlayer2D:volume_db")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [-6.804]
+}
+
+[sub_resource type="Animation" id="Animation_4hkxj"]
+resource_name = "Trans"
+length = 10.0
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("CanvasLayer/ColorRect:color")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 5, 7.9666667, 10.033334),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 0,
+"values": [Color(0, 0, 0, 1), Color(0, 0, 0, 0), Color(0, 0, 0, 0.09803922), Color(0, 0, 0, 0)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_qmqfe"]
+_data = {
+&"FinTrans": SubResource("Animation_kfjwn"),
+&"RESET": SubResource("Animation_e05sn"),
+&"Trans": SubResource("Animation_4hkxj")
+}
+
+[node name="Menu" type="Control" unique_id=1694503480]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -42.0
+offset_right = -42.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_qmqfe")
+
+[node name="Backgrounds" type="Sprite2D" parent="." unique_id=1218413815]
+position = Vector2(1017.99994, 647)
+scale = Vector2(7, 7)
+texture = ExtResource("1_0h2wq")
+hframes = 4
+
+[node name="CapturaDePantalla20260211204610" type="Sprite2D" parent="." unique_id=1007254634]
+position = Vector2(268, 611)
+scale = Vector2(4, 4)
+texture = ExtResource("2_4hkxj")
+
+[node name="CapturaDePantalla20260211204616" type="Sprite2D" parent="." unique_id=1388193264]
+position = Vector2(1844, 465)
+scale = Vector2(4, 4)
+texture = ExtResource("3_qmqfe")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=2100580564]
+libraries/ = SubResource("AnimationLibrary_qmqfe")
+
+[node name="Label" type="Label" parent="." unique_id=1585740091]
+layout_mode = 0
+offset_left = 126.0
+offset_top = 68.0
+offset_right = 1898.0
+offset_bottom = 533.0
+theme_override_fonts/font = ExtResource("2_wfiwe")
+theme_override_font_sizes/font_size = 120
+text = "Whispers of the Lost Shadows"
+
+[node name="Label2" type="Label" parent="." unique_id=175454215]
+layout_mode = 0
+offset_left = 1511.0
+offset_top = 1006.0
+offset_right = 3283.0
+offset_bottom = 1471.0
+theme_override_fonts/font = ExtResource("2_wfiwe")
+theme_override_font_sizes/font_size = 25
+text = "A game created by XogosAqui
+"
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1543432832]
+
+[node name="ColorRect" type="ColorRect" parent="CanvasLayer" unique_id=1194531269]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 1)
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="." unique_id=1132177721]
+stream = ExtResource("6_kfjwn")
+volume_db = -6.804
+pitch_scale = 0.89
+
+[connection signal="finished" from="AudioStreamPlayer2D" to="." method="_on_audio_stream_player_2d_finished"]

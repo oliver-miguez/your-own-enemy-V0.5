@@ -1,0 +1,40 @@
+[gd_scene format=3 uid="uid://ccavv474yea7x"]
+
+[ext_resource type="Script" uid="uid://cb3m1j5nml2jh" path="res://Scenes/Objetos/libreria_tocha.gd" id="1_in8dw"]
+[ext_resource type="Texture2D" uid="uid://c8rjc0k218dvg" path="res://Art/Libreria tocha.png" id="1_yr28n"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_aalmw"]
+size = Vector2(27, 20)
+
+[node name="Libreria Tocha" type="Node2D" unique_id=1032679317]
+script = ExtResource("1_in8dw")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1631540408]
+scale = Vector2(0.3, 0.3)
+texture = ExtResource("1_yr28n")
+
+[node name="Libro1" type="Area2D" parent="." unique_id=1741155767]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Libro1" unique_id=1770649125]
+position = Vector2(-52, 51)
+shape = SubResource("RectangleShape2D_aalmw")
+
+[node name="Libro2" type="Area2D" parent="." unique_id=401441040]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Libro2" unique_id=1857882544]
+position = Vector2(1, 52)
+shape = SubResource("RectangleShape2D_aalmw")
+
+[node name="Libro3" type="Area2D" parent="." unique_id=605357927]
+position = Vector2(59, 0)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Libro3" unique_id=1470476113]
+position = Vector2(-2, 51)
+shape = SubResource("RectangleShape2D_aalmw")
+
+[connection signal="body_entered" from="Libro1" to="." method="_on_libro_1_body_entered"]
+[connection signal="body_exited" from="Libro1" to="." method="_on_libro_1_body_exited"]
+[connection signal="body_entered" from="Libro2" to="." method="_on_libro_2_body_entered"]
+[connection signal="body_exited" from="Libro2" to="." method="_on_libro_2_body_exited"]
+[connection signal="body_entered" from="Libro3" to="." method="_on_libro_3_body_entered"]
+[connection signal="body_exited" from="Libro3" to="." method="_on_libro_3_body_exited"]
